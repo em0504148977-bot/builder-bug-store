@@ -4,13 +4,25 @@
     "name": "Efrat"
   },
   "metadata": {
-    "description": "Claude Code plugin store for Builder bug reporting"
+    "description": "Claude Code plugin store for Builder bug reporting and git workflow"
   },
   "plugins": [
     {
       "name": "builder-bugs",
       "source": "./plugins/builder-bugs",
       "description": "Builder bug skills: open-bug, test-case",
+      "version": "0.1.0"
+    },
+    {
+      "name": "cleanup-branch",
+      "source": "./plugins/cleanup-branch",
+      "description": "Clean up branches after a feature's PR is merged",
+      "version": "0.1.0"
+    },
+    {
+      "name": "feature-new",
+      "source": "./plugins/feature-new",
+      "description": "Carry a new feature from a fresh branch to a PR",
       "version": "0.1.0"
     }
   ]

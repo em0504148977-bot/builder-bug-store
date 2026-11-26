@@ -1,0 +1,8 @@
+{
+  "name": "cleanup-branch",
+  "description": "cleanup-branch skill",
+  "version": "0.1.0",
+  "author": {
+    "name": "Efrat"
+  }
+}
