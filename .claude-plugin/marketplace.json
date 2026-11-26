@@ -1,0 +1,17 @@
+{
+  "name": "builder-bug-store",
+  "owner": {
+    "name": "Efrat"
+  },
+  "metadata": {
+    "description": "Claude Code plugin store for Builder bug reporting"
+  },
+  "plugins": [
+    {
+      "name": "builder-bugs",
+      "source": "./plugins/builder-bugs",
+      "description": "Builder bug skills: open-bug, test-case",
+      "version": "0.1.0"
+    }
+  ]
+}
